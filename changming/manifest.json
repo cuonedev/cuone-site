@@ -1,0 +1,38 @@
+{
+  "title": "长明",
+  "subtitle": "燃灯人陆长明传",
+  "chapters": 124,
+  "chars": 384166,
+  "volumes": [
+    {
+      "dir": "volume-01",
+      "label": "卷一 · 枯灯村",
+      "start": 1,
+      "end": 24
+    },
+    {
+      "dir": "volume-02",
+      "label": "卷二 · 青石城",
+      "start": 25,
+      "end": 52
+    },
+    {
+      "dir": "volume-03",
+      "label": "卷三 · 镇夜关",
+      "start": 53,
+      "end": 78
+    },
+    {
+      "dir": "volume-04",
+      "label": "卷四 · 天枢城",
+      "start": 79,
+      "end": 104
+    },
+    {
+      "dir": "volume-05",
+      "label": "卷五 · 长明",
+      "start": 105,
+      "end": 124
+    }
+  ]
+}
