@@ -3,6 +3,7 @@
 source "https://rubygems.org"
 
 gem "jekyll-theme-chirpy", "~> 7.6"
+gem "bigdecimal"
 
 platforms :windows, :jruby do
   gem "tzinfo", ">= 1", "< 3"
