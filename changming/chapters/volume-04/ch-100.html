@@ -1,37 +1,32 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="paper" data-font="2" data-leading="1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="《长明》卷四天枢城，第一百章 醒悟。">
-<meta name="theme-color" content="#f6f0e3" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#16140f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f1e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15130f" media="(prefers-color-scheme: dark)">
 <title>第一百章 醒悟 · 长明</title>
 <link rel="stylesheet" href="../../assets/reader.css">
 <script src="../../assets/reader.js" defer></script>
 </head>
-<body data-chapter="chapters/volume-04/ch-100.html" data-title="第一百章 醒悟">
-<div class="progress-track" aria-hidden="true"><div class="progress-bar" id="progress-bar"></div></div>
-<header class="topbar">
-  <div class="topbar-inner">
-    <a class="brand" href="../../index.html"><b>长明</b><span>燃灯人陆长明传</span></a>
-    <div class="controls">
-      <button class="ctl icon" type="button" data-action="font-minus" aria-label="减小字号" title="减小字号">A−</button>
-      <button class="ctl icon" type="button" data-action="font-plus" aria-label="增大字号" title="增大字号">A+</button>
-      <button class="ctl icon" type="button" data-action="theme" aria-label="切换深浅色" title="切换深浅色">夜</button>
-      <a class="ctl" href="../../index.html">目录</a>
-    </div>
-  </div>
-</header>
-<main class="chapter-shell">
-  <article class="chapter">
-    <header class="chapter-head">
-      <p class="chapter-kicker">卷四 · 天枢城 · 第一百章</p>
-      <h1>醒悟</h1>
-    </header>
-    <div class="chapter-body">
+<body class="reader-body mode-paginate" data-root="../../" data-chapter="chapters/volume-04/ch-100.html" data-title="第一百章 醒悟" data-chapters="../../chapters.json" data-number="100" data-total="124">
+<div class="reader mode-paginate" id="reader">
+  <header class="hud hud-top" id="hud-top">
+    <a class="hud-btn hud-back" href="../../index.html" aria-label="返回书架">‹ <span>书架</span></a>
+    <div class="hud-title"><span>第一百章 醒悟</span></div>
+    <button class="hud-btn" type="button" data-action="open-toc">目录</button>
+  </header>
+
+  <main class="stage" id="stage" aria-label="阅读区域">
+    <div class="page-flow" id="page-flow">
+      <article class="chapter-body" id="chapter-content">
+        <header class="chapter-head">
+          <p class="chapter-kicker">卷四 · 天枢城</p>
+          <h1>醒悟</h1>
+        </header>
 <p>顾寒舟在铜鼎边蹲了下来。</p>
 <p>鼎口那一圈被火烤得发暗。他伸手在鼎壁上摸了一圈，又用指节敲了敲，侧耳去听。回声闷闷的，像敲在一口填满了沙的缸上。</p>
 <p>“少了三成。”他又说了一遍，“四万七千盏命火，一盏一盏都有数。鼎能盛多少，灯尺上有刻度。我算过七遍。”</p>
@@ -115,17 +110,81 @@
 <p>“我算过了。”他说。</p>
 <p>“你算错了。”长明说。</p>
 <p>“这一笔，我认。”</p>
+      </article>
     </div>
+  </main>
 
-    <footer class="chapter-foot">
-      <a class="pager prev" id="prev-link" href="ch-099.html"><span>上一章</span><b>第九十九章 决战·账</b></a>
-      <a class="pager next" id="next-link" href="ch-101.html"><span>下一章</span><b>第一百零一章 引灯</b></a>
-    </footer>
-  </article>
-</main>
-<footer class="footnote wrap">
-  <span>《长明》· 卷四《天枢城》</span>
-  <span>← → 键翻章 · 进度仅存本机</span>
-</footer>
+  <footer class="hud hud-bottom" id="hud-bottom">
+    <div class="hud-progress">
+      <div class="hud-progress-text">
+        <span id="progress-text">第 1 / 1 页</span>
+        <span id="progress-percent">0%</span>
+      </div>
+      <div class="hud-bar" aria-hidden="true"><div class="hud-bar-fill" id="progress-fill"></div></div>
+    </div>
+    <nav class="hud-actions" aria-label="阅读操作">
+      <a class="hud-action" data-nav="prev" href="ch-099.html">上一章</a>
+      <button class="hud-action" type="button" data-action="open-toc">目录</button>
+      <button class="hud-action" type="button" data-action="open-settings">设置</button>
+      <a class="hud-action" data-nav="next" href="ch-101.html">下一章</a>
+    </nav>
+  </footer>
+
+  <div class="overlay-mask" id="overlay-mask" hidden></div>
+
+  <aside class="drawer" id="toc-drawer" aria-label="章节目录" hidden>
+    <header class="drawer-head">
+      <div>
+        <p class="drawer-kicker">长明</p>
+        <h2>目录</h2>
+      </div>
+      <button class="hud-btn" type="button" data-action="close-toc" aria-label="关闭目录">关闭</button>
+    </header>
+    <nav class="drawer-list" id="toc-list" aria-label="全部章节"></nav>
+  </aside>
+
+  <section class="sheet" id="settings-sheet" aria-label="阅读设置" hidden>
+    <header class="sheet-head">
+      <h2>阅读设置</h2>
+      <button class="hud-btn" type="button" data-action="close-settings">完成</button>
+    </header>
+    <div class="sheet-body">
+      <div class="setting-row">
+        <span class="setting-label">字号</span>
+        <div class="stepper">
+          <button class="ctl" type="button" data-action="font-minus" aria-label="减小字号">A−</button>
+          <span class="font-level" id="font-level">标准</span>
+          <button class="ctl" type="button" data-action="font-plus" aria-label="增大字号">A+</button>
+        </div>
+      </div>
+      <div class="setting-row">
+        <span class="setting-label">行距</span>
+        <div class="seg" role="group" aria-label="行距">
+          <button type="button" data-leading-choice="0">紧凑</button>
+          <button type="button" data-leading-choice="1">标准</button>
+          <button type="button" data-leading-choice="2">宽松</button>
+        </div>
+      </div>
+      <div class="setting-row">
+        <span class="setting-label">背景</span>
+        <div class="theme-choices" role="group" aria-label="阅读背景">
+          <button type="button" class="theme-choice" data-theme-choice="paper"><i></i>纸白</button>
+          <button type="button" class="theme-choice" data-theme-choice="sepia"><i></i>羊皮</button>
+          <button type="button" class="theme-choice" data-theme-choice="green"><i></i>护眼</button>
+          <button type="button" class="theme-choice" data-theme-choice="dark"><i></i>夜间</button>
+        </div>
+      </div>
+      <div class="setting-row">
+        <span class="setting-label">翻页</span>
+        <div class="seg" role="group" aria-label="翻页方式">
+          <button type="button" data-mode-choice="paginate">左右翻页</button>
+          <button type="button" data-mode-choice="scroll">上下滚动</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</div>
 </body>
 </html>

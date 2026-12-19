@@ -1,221 +1,230 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="paper" data-font="2" data-leading="1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="人间无日，万城靠灯而活。天生“不灭灯芯”的少年能替将死之人续灯，却要以自己的记忆作灯油。他用三百年点亮一座又一座城，最终点燃天穹，却忘了自己的名字。">
-<meta name="theme-color" content="#f6f0e3" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#16140f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f1e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15130f" media="(prefers-color-scheme: dark)">
 <title>长明 · 燃灯人陆长明传</title>
 <link rel="stylesheet" href="assets/reader.css">
 <script src="assets/reader.js" defer></script>
 </head>
-<body>
-<header class="topbar">
-  <div class="topbar-inner">
+<body class="home-body">
+<header class="home-top">
+  <div class="home-top-inner">
     <a class="brand" href="index.html"><b>长明</b><span>燃灯人陆长明传</span></a>
     <div class="controls">
-      <button class="ctl icon" type="button" data-action="font-minus" aria-label="减小字号" title="减小字号">A−</button>
-      <button class="ctl icon" type="button" data-action="font-plus" aria-label="增大字号" title="增大字号">A+</button>
-      <button class="ctl icon" type="button" data-action="theme" aria-label="切换深浅色" title="切换深浅色">夜</button>
+      <button class="ctl theme-ctl" type="button" data-action="theme" aria-label="切换深浅色" title="切换深浅色">夜</button>
     </div>
   </div>
 </header>
-<main class="wrap">
-  <section class="hero">
-    <div>
+<main class="home">
+  <section class="book-hero">
+    <div class="book-info">
       <p class="hero-kicker">东方玄幻 · 人物传记</p>
       <h1>长明</h1>
       <p class="hero-sub">燃灯人陆长明传</p>
+      <ul class="book-meta">
+        <li>共 124 章</li>
+        <li>约 38.4 万字</li>
+        <li>五卷</li>
+      </ul>
       <p class="hero-desc">人间无日，万城靠灯而活。天生“不灭灯芯”的少年能替将死之人续灯，却要以自己的记忆作灯油。他用三百年点亮一座又一座城，最终点燃天穹，却忘了自己的名字。</p>
-      <div class="continue-card" id="continue-box" hidden>
-        <span>上次读到</span>
-        <a id="continue-link" href="chapters/volume-01/ch-001.html">继续阅读</a>
-      </div>
       <div class="hero-actions">
-        <a class="btn" href="chapters/volume-01/ch-001.html">开始阅读</a>
-        <a class="btn ghost" href="#toc">章节目录</a>
+        <a class="btn primary" id="start-btn" href="chapters/volume-01/ch-001.html">开始阅读</a>
+        <a class="btn ghost" href="#toc">查看目录</a>
       </div>
-      <nav class="volume-nav" aria-label="分卷跳转">
-      <a href="#volume-01">卷一 · 枯灯村</a>
-      <a href="#volume-02">卷二 · 青石城</a>
-      <a href="#volume-03">卷三 · 镇夜关</a>
-      <a href="#volume-04">卷四 · 天枢城</a>
-      <a href="#volume-05">卷五 · 长明</a>
-      </nav>
+      <p class="start-note" id="start-note">从第一章开始</p>
     </div>
-    <div class="seal" aria-hidden="true"><div class="seal-inner">长明</div></div>
+    <div class="book-cover" aria-hidden="true">
+      <div class="cover-frame">
+        <span class="cover-title">长明</span>
+        <span class="cover-line" aria-hidden="true"></span>
+        <span class="cover-sub">燃灯人陆长明传</span>
+        <span class="cover-seal">长明</span>
+      </div>
+    </div>
   </section>
+
+  <nav class="volume-nav" aria-label="分卷跳转">
+    <a href="#volume-01">卷一 · 枯灯村</a>
+    <a href="#volume-02">卷二 · 青石城</a>
+    <a href="#volume-03">卷三 · 镇夜关</a>
+    <a href="#volume-04">卷四 · 天枢城</a>
+    <a href="#volume-05">卷五 · 长明</a>
+  </nav>
+
   <div class="toc" id="toc">
-    <section aria-labelledby="volume-01">
+    <section class="volume-section" aria-labelledby="volume-01">
       <div class="volume-head" id="volume-01">
         <h2>卷一 · 枯灯村</h2>
         <span>24 章 · 74,538 字</span>
       </div>
       <ol class="chapter-grid">
-        <li><a href="chapters/volume-01/ch-001.html"><span class="ch-num">001</span><span class="ch-title">乱葬岗的灯</span></a></li>
-        <li><a href="chapters/volume-01/ch-002.html"><span class="ch-num">002</span><span class="ch-title">枯灯村</span></a></li>
-        <li><a href="chapters/volume-01/ch-003.html"><span class="ch-num">003</span><span class="ch-title">不熄</span></a></li>
-        <li><a href="chapters/volume-01/ch-004.html"><span class="ch-num">004</span><span class="ch-title">灯油贵</span></a></li>
-        <li><a href="chapters/volume-01/ch-005.html"><span class="ch-num">005</span><span class="ch-title">点灯人</span></a></li>
-        <li><a href="chapters/volume-01/ch-006.html"><span class="ch-num">006</span><span class="ch-title">引魂灯</span></a></li>
-        <li><a href="chapters/volume-01/ch-007.html"><span class="ch-num">007</span><span class="ch-title">阿萤的萤灯</span></a></li>
-        <li><a href="chapters/volume-01/ch-008.html"><span class="ch-num">008</span><span class="ch-title">小镇灯会</span></a></li>
-        <li><a href="chapters/volume-01/ch-009.html"><span class="ch-num">009</span><span class="ch-title">征灯使</span></a></li>
-        <li><a href="chapters/volume-01/ch-010.html"><span class="ch-num">010</span><span class="ch-title">夜潮前兆</span></a></li>
-        <li><a href="chapters/volume-01/ch-011.html"><span class="ch-num">011</span><span class="ch-title">寒潮</span></a></li>
-        <li><a href="chapters/volume-01/ch-012.html"><span class="ch-num">012</span><span class="ch-title">守灯人</span></a></li>
-        <li><a href="chapters/volume-01/ch-013.html"><span class="ch-num">013</span><span class="ch-title">灯楼将倾</span></a></li>
-        <li><a href="chapters/volume-01/ch-014.html"><span class="ch-num">014</span><span class="ch-title">一炷香</span></a></li>
-        <li><a href="chapters/volume-01/ch-015.html"><span class="ch-num">015</span><span class="ch-title">最后一盏引魂灯</span></a></li>
-        <li><a href="chapters/volume-01/ch-016.html"><span class="ch-num">016</span><span class="ch-title">破铜灯</span></a></li>
-        <li><a href="chapters/volume-01/ch-017.html"><span class="ch-num">017</span><span class="ch-title">离村前夜</span></a></li>
-        <li><a href="chapters/volume-01/ch-018.html"><span class="ch-num">018</span><span class="ch-title">山路</span></a></li>
-        <li><a href="chapters/volume-01/ch-019.html"><span class="ch-num">019</span><span class="ch-title">云雾驿</span></a></li>
-        <li><a href="chapters/volume-01/ch-020.html"><span class="ch-num">020</span><span class="ch-title">青石城下</span></a></li>
-        <li><a href="chapters/volume-01/ch-021.html"><span class="ch-num">021</span><span class="ch-title">入城</span></a></li>
-        <li><a href="chapters/volume-01/ch-022.html"><span class="ch-num">022</span><span class="ch-title">灯市</span></a></li>
-        <li><a href="chapters/volume-01/ch-023.html"><span class="ch-num">023</span><span class="ch-title">白鹿书院</span></a></li>
-        <li><a href="chapters/volume-01/ch-024.html"><span class="ch-num">024</span><span class="ch-title">灯下</span></a></li>
+        <li><a href="chapters/volume-01/ch-001.html" data-chapter-link="chapters/volume-01/ch-001.html"><span class="ch-num">001</span><span class="ch-title">乱葬岗的灯</span></a></li>
+        <li><a href="chapters/volume-01/ch-002.html" data-chapter-link="chapters/volume-01/ch-002.html"><span class="ch-num">002</span><span class="ch-title">枯灯村</span></a></li>
+        <li><a href="chapters/volume-01/ch-003.html" data-chapter-link="chapters/volume-01/ch-003.html"><span class="ch-num">003</span><span class="ch-title">不熄</span></a></li>
+        <li><a href="chapters/volume-01/ch-004.html" data-chapter-link="chapters/volume-01/ch-004.html"><span class="ch-num">004</span><span class="ch-title">灯油贵</span></a></li>
+        <li><a href="chapters/volume-01/ch-005.html" data-chapter-link="chapters/volume-01/ch-005.html"><span class="ch-num">005</span><span class="ch-title">点灯人</span></a></li>
+        <li><a href="chapters/volume-01/ch-006.html" data-chapter-link="chapters/volume-01/ch-006.html"><span class="ch-num">006</span><span class="ch-title">引魂灯</span></a></li>
+        <li><a href="chapters/volume-01/ch-007.html" data-chapter-link="chapters/volume-01/ch-007.html"><span class="ch-num">007</span><span class="ch-title">阿萤的萤灯</span></a></li>
+        <li><a href="chapters/volume-01/ch-008.html" data-chapter-link="chapters/volume-01/ch-008.html"><span class="ch-num">008</span><span class="ch-title">小镇灯会</span></a></li>
+        <li><a href="chapters/volume-01/ch-009.html" data-chapter-link="chapters/volume-01/ch-009.html"><span class="ch-num">009</span><span class="ch-title">征灯使</span></a></li>
+        <li><a href="chapters/volume-01/ch-010.html" data-chapter-link="chapters/volume-01/ch-010.html"><span class="ch-num">010</span><span class="ch-title">夜潮前兆</span></a></li>
+        <li><a href="chapters/volume-01/ch-011.html" data-chapter-link="chapters/volume-01/ch-011.html"><span class="ch-num">011</span><span class="ch-title">寒潮</span></a></li>
+        <li><a href="chapters/volume-01/ch-012.html" data-chapter-link="chapters/volume-01/ch-012.html"><span class="ch-num">012</span><span class="ch-title">守灯人</span></a></li>
+        <li><a href="chapters/volume-01/ch-013.html" data-chapter-link="chapters/volume-01/ch-013.html"><span class="ch-num">013</span><span class="ch-title">灯楼将倾</span></a></li>
+        <li><a href="chapters/volume-01/ch-014.html" data-chapter-link="chapters/volume-01/ch-014.html"><span class="ch-num">014</span><span class="ch-title">一炷香</span></a></li>
+        <li><a href="chapters/volume-01/ch-015.html" data-chapter-link="chapters/volume-01/ch-015.html"><span class="ch-num">015</span><span class="ch-title">最后一盏引魂灯</span></a></li>
+        <li><a href="chapters/volume-01/ch-016.html" data-chapter-link="chapters/volume-01/ch-016.html"><span class="ch-num">016</span><span class="ch-title">破铜灯</span></a></li>
+        <li><a href="chapters/volume-01/ch-017.html" data-chapter-link="chapters/volume-01/ch-017.html"><span class="ch-num">017</span><span class="ch-title">离村前夜</span></a></li>
+        <li><a href="chapters/volume-01/ch-018.html" data-chapter-link="chapters/volume-01/ch-018.html"><span class="ch-num">018</span><span class="ch-title">山路</span></a></li>
+        <li><a href="chapters/volume-01/ch-019.html" data-chapter-link="chapters/volume-01/ch-019.html"><span class="ch-num">019</span><span class="ch-title">云雾驿</span></a></li>
+        <li><a href="chapters/volume-01/ch-020.html" data-chapter-link="chapters/volume-01/ch-020.html"><span class="ch-num">020</span><span class="ch-title">青石城下</span></a></li>
+        <li><a href="chapters/volume-01/ch-021.html" data-chapter-link="chapters/volume-01/ch-021.html"><span class="ch-num">021</span><span class="ch-title">入城</span></a></li>
+        <li><a href="chapters/volume-01/ch-022.html" data-chapter-link="chapters/volume-01/ch-022.html"><span class="ch-num">022</span><span class="ch-title">灯市</span></a></li>
+        <li><a href="chapters/volume-01/ch-023.html" data-chapter-link="chapters/volume-01/ch-023.html"><span class="ch-num">023</span><span class="ch-title">白鹿书院</span></a></li>
+        <li><a href="chapters/volume-01/ch-024.html" data-chapter-link="chapters/volume-01/ch-024.html"><span class="ch-num">024</span><span class="ch-title">灯下</span></a></li>
       </ol>
     </section>
-    <section aria-labelledby="volume-02">
+    <section class="volume-section" aria-labelledby="volume-02">
       <div class="volume-head" id="volume-02">
         <h2>卷二 · 青石城</h2>
         <span>28 章 · 87,720 字</span>
       </div>
       <ol class="chapter-grid">
-        <li><a href="chapters/volume-02/ch-025.html"><span class="ch-num">025</span><span class="ch-title">入铺</span></a></li>
-        <li><a href="chapters/volume-02/ch-026.html"><span class="ch-num">026</span><span class="ch-title">削灯芯</span></a></li>
-        <li><a href="chapters/volume-02/ch-027.html"><span class="ch-num">027</span><span class="ch-title">灯市规矩</span></a></li>
-        <li><a href="chapters/volume-02/ch-028.html"><span class="ch-num">028</span><span class="ch-title">白鹿书院</span></a></li>
-        <li><a href="chapters/volume-02/ch-029.html"><span class="ch-num">029</span><span class="ch-title">一夜争论</span></a></li>
-        <li><a href="chapters/volume-02/ch-030.html"><span class="ch-num">030</span><span class="ch-title">寒舟旧事</span></a></li>
-        <li><a href="chapters/volume-02/ch-031.html"><span class="ch-num">031</span><span class="ch-title">地下灯市</span></a></li>
-        <li><a href="chapters/volume-02/ch-032.html"><span class="ch-num">032</span><span class="ch-title">灯灰</span></a></li>
-        <li><a href="chapters/volume-02/ch-033.html"><span class="ch-num">033</span><span class="ch-title">老周头的铺子</span></a></li>
-        <li><a href="chapters/volume-02/ch-034.html"><span class="ch-num">034</span><span class="ch-title">油尽</span></a></li>
-        <li><a href="chapters/volume-02/ch-035.html"><span class="ch-num">035</span><span class="ch-title">续灯</span></a></li>
-        <li><a href="chapters/volume-02/ch-036.html"><span class="ch-num">036</span><span class="ch-title">告别</span></a></li>
-        <li><a href="chapters/volume-02/ch-037.html"><span class="ch-num">037</span><span class="ch-title">噬光蛾</span></a></li>
-        <li><a href="chapters/volume-02/ch-038.html"><span class="ch-num">038</span><span class="ch-title">将熄</span></a></li>
-        <li><a href="chapters/volume-02/ch-039.html"><span class="ch-num">039</span><span class="ch-title">问名</span></a></li>
-        <li><a href="chapters/volume-02/ch-040.html"><span class="ch-num">040</span><span class="ch-title">忘名</span></a></li>
-        <li><a href="chapters/volume-02/ch-041.html"><span class="ch-num">041</span><span class="ch-title">你叫长明</span></a></li>
-        <li><a href="chapters/volume-02/ch-042.html"><span class="ch-num">042</span><span class="ch-title">萤册</span></a></li>
-        <li><a href="chapters/volume-02/ch-043.html"><span class="ch-num">043</span><span class="ch-title">青灯试</span></a></li>
-        <li><a href="chapters/volume-02/ch-044.html"><span class="ch-num">044</span><span class="ch-title">走马灯</span></a></li>
-        <li><a href="chapters/volume-02/ch-045.html"><span class="ch-num">045</span><span class="ch-title">司夜司</span></a></li>
-        <li><a href="chapters/volume-02/ch-046.html"><span class="ch-num">046</span><span class="ch-title">司夜司的夜</span></a></li>
-        <li><a href="chapters/volume-02/ch-047.html"><span class="ch-num">047</span><span class="ch-title">强征灯油</span></a></li>
-        <li><a href="chapters/volume-02/ch-048.html"><span class="ch-num">048</span><span class="ch-title">半条灯市</span></a></li>
-        <li><a href="chapters/volume-02/ch-049.html"><span class="ch-num">049</span><span class="ch-title">阿萤的铺子</span></a></li>
-        <li><a href="chapters/volume-02/ch-050.html"><span class="ch-num">050</span><span class="ch-title">灯船启程</span></a></li>
-        <li><a href="chapters/volume-02/ch-051.html"><span class="ch-num">051</span><span class="ch-title">灯河夜话</span></a></li>
-        <li><a href="chapters/volume-02/ch-052.html"><span class="ch-num">052</span><span class="ch-title">萤册·第一条</span></a></li>
+        <li><a href="chapters/volume-02/ch-025.html" data-chapter-link="chapters/volume-02/ch-025.html"><span class="ch-num">025</span><span class="ch-title">入铺</span></a></li>
+        <li><a href="chapters/volume-02/ch-026.html" data-chapter-link="chapters/volume-02/ch-026.html"><span class="ch-num">026</span><span class="ch-title">削灯芯</span></a></li>
+        <li><a href="chapters/volume-02/ch-027.html" data-chapter-link="chapters/volume-02/ch-027.html"><span class="ch-num">027</span><span class="ch-title">灯市规矩</span></a></li>
+        <li><a href="chapters/volume-02/ch-028.html" data-chapter-link="chapters/volume-02/ch-028.html"><span class="ch-num">028</span><span class="ch-title">白鹿书院</span></a></li>
+        <li><a href="chapters/volume-02/ch-029.html" data-chapter-link="chapters/volume-02/ch-029.html"><span class="ch-num">029</span><span class="ch-title">一夜争论</span></a></li>
+        <li><a href="chapters/volume-02/ch-030.html" data-chapter-link="chapters/volume-02/ch-030.html"><span class="ch-num">030</span><span class="ch-title">寒舟旧事</span></a></li>
+        <li><a href="chapters/volume-02/ch-031.html" data-chapter-link="chapters/volume-02/ch-031.html"><span class="ch-num">031</span><span class="ch-title">地下灯市</span></a></li>
+        <li><a href="chapters/volume-02/ch-032.html" data-chapter-link="chapters/volume-02/ch-032.html"><span class="ch-num">032</span><span class="ch-title">灯灰</span></a></li>
+        <li><a href="chapters/volume-02/ch-033.html" data-chapter-link="chapters/volume-02/ch-033.html"><span class="ch-num">033</span><span class="ch-title">老周头的铺子</span></a></li>
+        <li><a href="chapters/volume-02/ch-034.html" data-chapter-link="chapters/volume-02/ch-034.html"><span class="ch-num">034</span><span class="ch-title">油尽</span></a></li>
+        <li><a href="chapters/volume-02/ch-035.html" data-chapter-link="chapters/volume-02/ch-035.html"><span class="ch-num">035</span><span class="ch-title">续灯</span></a></li>
+        <li><a href="chapters/volume-02/ch-036.html" data-chapter-link="chapters/volume-02/ch-036.html"><span class="ch-num">036</span><span class="ch-title">告别</span></a></li>
+        <li><a href="chapters/volume-02/ch-037.html" data-chapter-link="chapters/volume-02/ch-037.html"><span class="ch-num">037</span><span class="ch-title">噬光蛾</span></a></li>
+        <li><a href="chapters/volume-02/ch-038.html" data-chapter-link="chapters/volume-02/ch-038.html"><span class="ch-num">038</span><span class="ch-title">将熄</span></a></li>
+        <li><a href="chapters/volume-02/ch-039.html" data-chapter-link="chapters/volume-02/ch-039.html"><span class="ch-num">039</span><span class="ch-title">问名</span></a></li>
+        <li><a href="chapters/volume-02/ch-040.html" data-chapter-link="chapters/volume-02/ch-040.html"><span class="ch-num">040</span><span class="ch-title">忘名</span></a></li>
+        <li><a href="chapters/volume-02/ch-041.html" data-chapter-link="chapters/volume-02/ch-041.html"><span class="ch-num">041</span><span class="ch-title">你叫长明</span></a></li>
+        <li><a href="chapters/volume-02/ch-042.html" data-chapter-link="chapters/volume-02/ch-042.html"><span class="ch-num">042</span><span class="ch-title">萤册</span></a></li>
+        <li><a href="chapters/volume-02/ch-043.html" data-chapter-link="chapters/volume-02/ch-043.html"><span class="ch-num">043</span><span class="ch-title">青灯试</span></a></li>
+        <li><a href="chapters/volume-02/ch-044.html" data-chapter-link="chapters/volume-02/ch-044.html"><span class="ch-num">044</span><span class="ch-title">走马灯</span></a></li>
+        <li><a href="chapters/volume-02/ch-045.html" data-chapter-link="chapters/volume-02/ch-045.html"><span class="ch-num">045</span><span class="ch-title">司夜司</span></a></li>
+        <li><a href="chapters/volume-02/ch-046.html" data-chapter-link="chapters/volume-02/ch-046.html"><span class="ch-num">046</span><span class="ch-title">司夜司的夜</span></a></li>
+        <li><a href="chapters/volume-02/ch-047.html" data-chapter-link="chapters/volume-02/ch-047.html"><span class="ch-num">047</span><span class="ch-title">强征灯油</span></a></li>
+        <li><a href="chapters/volume-02/ch-048.html" data-chapter-link="chapters/volume-02/ch-048.html"><span class="ch-num">048</span><span class="ch-title">半条灯市</span></a></li>
+        <li><a href="chapters/volume-02/ch-049.html" data-chapter-link="chapters/volume-02/ch-049.html"><span class="ch-num">049</span><span class="ch-title">阿萤的铺子</span></a></li>
+        <li><a href="chapters/volume-02/ch-050.html" data-chapter-link="chapters/volume-02/ch-050.html"><span class="ch-num">050</span><span class="ch-title">灯船启程</span></a></li>
+        <li><a href="chapters/volume-02/ch-051.html" data-chapter-link="chapters/volume-02/ch-051.html"><span class="ch-num">051</span><span class="ch-title">灯河夜话</span></a></li>
+        <li><a href="chapters/volume-02/ch-052.html" data-chapter-link="chapters/volume-02/ch-052.html"><span class="ch-num">052</span><span class="ch-title">萤册·第一条</span></a></li>
       </ol>
     </section>
-    <section aria-labelledby="volume-03">
+    <section class="volume-section" aria-labelledby="volume-03">
       <div class="volume-head" id="volume-03">
         <h2>卷三 · 镇夜关</h2>
         <span>26 章 · 81,316 字</span>
       </div>
       <ol class="chapter-grid">
-        <li><a href="chapters/volume-03/ch-053.html"><span class="ch-num">053</span><span class="ch-title">北行灯船</span></a></li>
-        <li><a href="chapters/volume-03/ch-054.html"><span class="ch-num">054</span><span class="ch-title">独臂机关师</span></a></li>
-        <li><a href="chapters/volume-03/ch-055.html"><span class="ch-num">055</span><span class="ch-title">小石头</span></a></li>
-        <li><a href="chapters/volume-03/ch-056.html"><span class="ch-num">056</span><span class="ch-title">柳七娘</span></a></li>
-        <li><a href="chapters/volume-03/ch-057.html"><span class="ch-num">057</span><span class="ch-title">镇夜关</span></a></li>
-        <li><a href="chapters/volume-03/ch-058.html"><span class="ch-num">058</span><span class="ch-title">第一袭</span></a></li>
-        <li><a href="chapters/volume-03/ch-059.html"><span class="ch-num">059</span><span class="ch-title">灯兽</span></a></li>
-        <li><a href="chapters/volume-03/ch-060.html"><span class="ch-num">060</span><span class="ch-title">第二袭</span></a></li>
-        <li><a href="chapters/volume-03/ch-061.html"><span class="ch-num">061</span><span class="ch-title">赤灯</span></a></li>
-        <li><a href="chapters/volume-03/ch-062.html"><span class="ch-num">062</span><span class="ch-title">关内</span></a></li>
-        <li><a href="chapters/volume-03/ch-063.html"><span class="ch-num">063</span><span class="ch-title">缓兵</span></a></li>
-        <li><a href="chapters/volume-03/ch-064.html"><span class="ch-num">064</span><span class="ch-title">第三袭</span></a></li>
-        <li><a href="chapters/volume-03/ch-065.html"><span class="ch-num">065</span><span class="ch-title">少司命</span></a></li>
-        <li><a href="chapters/volume-03/ch-066.html"><span class="ch-num">066</span><span class="ch-title">焚灯令</span></a></li>
-        <li><a href="chapters/volume-03/ch-067.html"><span class="ch-num">067</span><span class="ch-title">账本</span></a></li>
-        <li><a href="chapters/volume-03/ch-068.html"><span class="ch-num">068</span><span class="ch-title">自愿者</span></a></li>
-        <li><a href="chapters/volume-03/ch-069.html"><span class="ch-num">069</span><span class="ch-title">拔灯相向</span></a></li>
-        <li><a href="chapters/volume-03/ch-070.html"><span class="ch-num">070</span><span class="ch-title">十年不夜</span></a></li>
-        <li><a href="chapters/volume-03/ch-071.html"><span class="ch-num">071</span><span class="ch-title">废城</span></a></li>
-        <li><a href="chapters/volume-03/ch-072.html"><span class="ch-num">072</span><span class="ch-title">百灯</span></a></li>
-        <li><a href="chapters/volume-03/ch-073.html"><span class="ch-num">073</span><span class="ch-title">一寸白</span></a></li>
-        <li><a href="chapters/volume-03/ch-074.html"><span class="ch-num">074</span><span class="ch-title">小石头</span></a></li>
-        <li><a href="chapters/volume-03/ch-075.html"><span class="ch-num">075</span><span class="ch-title">白发</span></a></li>
-        <li><a href="chapters/volume-03/ch-076.html"><span class="ch-num">076</span><span class="ch-title">长明公</span></a></li>
-        <li><a href="chapters/volume-03/ch-077.html"><span class="ch-num">077</span><span class="ch-title">天枢来使</span></a></li>
-        <li><a href="chapters/volume-03/ch-078.html"><span class="ch-num">078</span><span class="ch-title">南归</span></a></li>
+        <li><a href="chapters/volume-03/ch-053.html" data-chapter-link="chapters/volume-03/ch-053.html"><span class="ch-num">053</span><span class="ch-title">北行灯船</span></a></li>
+        <li><a href="chapters/volume-03/ch-054.html" data-chapter-link="chapters/volume-03/ch-054.html"><span class="ch-num">054</span><span class="ch-title">独臂机关师</span></a></li>
+        <li><a href="chapters/volume-03/ch-055.html" data-chapter-link="chapters/volume-03/ch-055.html"><span class="ch-num">055</span><span class="ch-title">小石头</span></a></li>
+        <li><a href="chapters/volume-03/ch-056.html" data-chapter-link="chapters/volume-03/ch-056.html"><span class="ch-num">056</span><span class="ch-title">柳七娘</span></a></li>
+        <li><a href="chapters/volume-03/ch-057.html" data-chapter-link="chapters/volume-03/ch-057.html"><span class="ch-num">057</span><span class="ch-title">镇夜关</span></a></li>
+        <li><a href="chapters/volume-03/ch-058.html" data-chapter-link="chapters/volume-03/ch-058.html"><span class="ch-num">058</span><span class="ch-title">第一袭</span></a></li>
+        <li><a href="chapters/volume-03/ch-059.html" data-chapter-link="chapters/volume-03/ch-059.html"><span class="ch-num">059</span><span class="ch-title">灯兽</span></a></li>
+        <li><a href="chapters/volume-03/ch-060.html" data-chapter-link="chapters/volume-03/ch-060.html"><span class="ch-num">060</span><span class="ch-title">第二袭</span></a></li>
+        <li><a href="chapters/volume-03/ch-061.html" data-chapter-link="chapters/volume-03/ch-061.html"><span class="ch-num">061</span><span class="ch-title">赤灯</span></a></li>
+        <li><a href="chapters/volume-03/ch-062.html" data-chapter-link="chapters/volume-03/ch-062.html"><span class="ch-num">062</span><span class="ch-title">关内</span></a></li>
+        <li><a href="chapters/volume-03/ch-063.html" data-chapter-link="chapters/volume-03/ch-063.html"><span class="ch-num">063</span><span class="ch-title">缓兵</span></a></li>
+        <li><a href="chapters/volume-03/ch-064.html" data-chapter-link="chapters/volume-03/ch-064.html"><span class="ch-num">064</span><span class="ch-title">第三袭</span></a></li>
+        <li><a href="chapters/volume-03/ch-065.html" data-chapter-link="chapters/volume-03/ch-065.html"><span class="ch-num">065</span><span class="ch-title">少司命</span></a></li>
+        <li><a href="chapters/volume-03/ch-066.html" data-chapter-link="chapters/volume-03/ch-066.html"><span class="ch-num">066</span><span class="ch-title">焚灯令</span></a></li>
+        <li><a href="chapters/volume-03/ch-067.html" data-chapter-link="chapters/volume-03/ch-067.html"><span class="ch-num">067</span><span class="ch-title">账本</span></a></li>
+        <li><a href="chapters/volume-03/ch-068.html" data-chapter-link="chapters/volume-03/ch-068.html"><span class="ch-num">068</span><span class="ch-title">自愿者</span></a></li>
+        <li><a href="chapters/volume-03/ch-069.html" data-chapter-link="chapters/volume-03/ch-069.html"><span class="ch-num">069</span><span class="ch-title">拔灯相向</span></a></li>
+        <li><a href="chapters/volume-03/ch-070.html" data-chapter-link="chapters/volume-03/ch-070.html"><span class="ch-num">070</span><span class="ch-title">十年不夜</span></a></li>
+        <li><a href="chapters/volume-03/ch-071.html" data-chapter-link="chapters/volume-03/ch-071.html"><span class="ch-num">071</span><span class="ch-title">废城</span></a></li>
+        <li><a href="chapters/volume-03/ch-072.html" data-chapter-link="chapters/volume-03/ch-072.html"><span class="ch-num">072</span><span class="ch-title">百灯</span></a></li>
+        <li><a href="chapters/volume-03/ch-073.html" data-chapter-link="chapters/volume-03/ch-073.html"><span class="ch-num">073</span><span class="ch-title">一寸白</span></a></li>
+        <li><a href="chapters/volume-03/ch-074.html" data-chapter-link="chapters/volume-03/ch-074.html"><span class="ch-num">074</span><span class="ch-title">小石头</span></a></li>
+        <li><a href="chapters/volume-03/ch-075.html" data-chapter-link="chapters/volume-03/ch-075.html"><span class="ch-num">075</span><span class="ch-title">白发</span></a></li>
+        <li><a href="chapters/volume-03/ch-076.html" data-chapter-link="chapters/volume-03/ch-076.html"><span class="ch-num">076</span><span class="ch-title">长明公</span></a></li>
+        <li><a href="chapters/volume-03/ch-077.html" data-chapter-link="chapters/volume-03/ch-077.html"><span class="ch-num">077</span><span class="ch-title">天枢来使</span></a></li>
+        <li><a href="chapters/volume-03/ch-078.html" data-chapter-link="chapters/volume-03/ch-078.html"><span class="ch-num">078</span><span class="ch-title">南归</span></a></li>
       </ol>
     </section>
-    <section aria-labelledby="volume-04">
+    <section class="volume-section" aria-labelledby="volume-04">
       <div class="volume-head" id="volume-04">
         <h2>卷四 · 天枢城</h2>
         <span>26 章 · 78,532 字</span>
       </div>
       <ol class="chapter-grid">
-        <li><a href="chapters/volume-04/ch-079.html"><span class="ch-num">079</span><span class="ch-title">天枢城</span></a></li>
-        <li><a href="chapters/volume-04/ch-080.html"><span class="ch-num">080</span><span class="ch-title">医馆</span></a></li>
-        <li><a href="chapters/volume-04/ch-081.html"><span class="ch-num">081</span><span class="ch-title">万灯节</span></a></li>
-        <li><a href="chapters/volume-04/ch-082.html"><span class="ch-num">082</span><span class="ch-title">闻九</span></a></li>
-        <li><a href="chapters/volume-04/ch-083.html"><span class="ch-num">083</span><span class="ch-title">万灯窖</span></a></li>
-        <li><a href="chapters/volume-04/ch-084.html"><span class="ch-num">084</span><span class="ch-title">焚灯台图纸</span></a></li>
-        <li><a href="chapters/volume-04/ch-085.html"><span class="ch-num">085</span><span class="ch-title">入司之邀</span></a></li>
-        <li><a href="chapters/volume-04/ch-086.html"><span class="ch-num">086</span><span class="ch-title">寒舟劝</span></a></li>
-        <li><a href="chapters/volume-04/ch-087.html"><span class="ch-num">087</span><span class="ch-title">烛渊投影</span></a></li>
-        <li><a href="chapters/volume-04/ch-088.html"><span class="ch-num">088</span><span class="ch-title">拒绝</span></a></li>
-        <li><a href="chapters/volume-04/ch-089.html"><span class="ch-num">089</span><span class="ch-title">雪夜</span></a></li>
-        <li><a href="chapters/volume-04/ch-090.html"><span class="ch-num">090</span><span class="ch-title">萤灯</span></a></li>
-        <li><a href="chapters/volume-04/ch-091.html"><span class="ch-num">091</span><span class="ch-title">灯下</span></a></li>
-        <li><a href="chapters/volume-04/ch-092.html"><span class="ch-num">092</span><span class="ch-title">续灯</span></a></li>
-        <li><a href="chapters/volume-04/ch-093.html"><span class="ch-num">093</span><span class="ch-title">一炷香</span></a></li>
-        <li><a href="chapters/volume-04/ch-094.html"><span class="ch-num">094</span><span class="ch-title">灯熄</span></a></li>
-        <li><a href="chapters/volume-04/ch-095.html"><span class="ch-num">095</span><span class="ch-title">空册</span></a></li>
-        <li><a href="chapters/volume-04/ch-096.html"><span class="ch-num">096</span><span class="ch-title">雪停</span></a></li>
-        <li><a href="chapters/volume-04/ch-097.html"><span class="ch-num">097</span><span class="ch-title">焚灯台启</span></a></li>
-        <li><a href="chapters/volume-04/ch-098.html"><span class="ch-num">098</span><span class="ch-title">决战·灯</span></a></li>
-        <li><a href="chapters/volume-04/ch-099.html"><span class="ch-num">099</span><span class="ch-title">决战·账</span></a></li>
-        <li><a href="chapters/volume-04/ch-100.html"><span class="ch-num">100</span><span class="ch-title">醒悟</span></a></li>
-        <li><a href="chapters/volume-04/ch-101.html"><span class="ch-num">101</span><span class="ch-title">引灯</span></a></li>
-        <li><a href="chapters/volume-04/ch-102.html"><span class="ch-num">102</span><span class="ch-title">烛渊</span></a></li>
-        <li><a href="chapters/volume-04/ch-103.html"><span class="ch-num">103</span><span class="ch-title">大夜启程</span></a></li>
-        <li><a href="chapters/volume-04/ch-104.html"><span class="ch-num">104</span><span class="ch-title">账本末页</span></a></li>
+        <li><a href="chapters/volume-04/ch-079.html" data-chapter-link="chapters/volume-04/ch-079.html"><span class="ch-num">079</span><span class="ch-title">天枢城</span></a></li>
+        <li><a href="chapters/volume-04/ch-080.html" data-chapter-link="chapters/volume-04/ch-080.html"><span class="ch-num">080</span><span class="ch-title">医馆</span></a></li>
+        <li><a href="chapters/volume-04/ch-081.html" data-chapter-link="chapters/volume-04/ch-081.html"><span class="ch-num">081</span><span class="ch-title">万灯节</span></a></li>
+        <li><a href="chapters/volume-04/ch-082.html" data-chapter-link="chapters/volume-04/ch-082.html"><span class="ch-num">082</span><span class="ch-title">闻九</span></a></li>
+        <li><a href="chapters/volume-04/ch-083.html" data-chapter-link="chapters/volume-04/ch-083.html"><span class="ch-num">083</span><span class="ch-title">万灯窖</span></a></li>
+        <li><a href="chapters/volume-04/ch-084.html" data-chapter-link="chapters/volume-04/ch-084.html"><span class="ch-num">084</span><span class="ch-title">焚灯台图纸</span></a></li>
+        <li><a href="chapters/volume-04/ch-085.html" data-chapter-link="chapters/volume-04/ch-085.html"><span class="ch-num">085</span><span class="ch-title">入司之邀</span></a></li>
+        <li><a href="chapters/volume-04/ch-086.html" data-chapter-link="chapters/volume-04/ch-086.html"><span class="ch-num">086</span><span class="ch-title">寒舟劝</span></a></li>
+        <li><a href="chapters/volume-04/ch-087.html" data-chapter-link="chapters/volume-04/ch-087.html"><span class="ch-num">087</span><span class="ch-title">烛渊投影</span></a></li>
+        <li><a href="chapters/volume-04/ch-088.html" data-chapter-link="chapters/volume-04/ch-088.html"><span class="ch-num">088</span><span class="ch-title">拒绝</span></a></li>
+        <li><a href="chapters/volume-04/ch-089.html" data-chapter-link="chapters/volume-04/ch-089.html"><span class="ch-num">089</span><span class="ch-title">雪夜</span></a></li>
+        <li><a href="chapters/volume-04/ch-090.html" data-chapter-link="chapters/volume-04/ch-090.html"><span class="ch-num">090</span><span class="ch-title">萤灯</span></a></li>
+        <li><a href="chapters/volume-04/ch-091.html" data-chapter-link="chapters/volume-04/ch-091.html"><span class="ch-num">091</span><span class="ch-title">灯下</span></a></li>
+        <li><a href="chapters/volume-04/ch-092.html" data-chapter-link="chapters/volume-04/ch-092.html"><span class="ch-num">092</span><span class="ch-title">续灯</span></a></li>
+        <li><a href="chapters/volume-04/ch-093.html" data-chapter-link="chapters/volume-04/ch-093.html"><span class="ch-num">093</span><span class="ch-title">一炷香</span></a></li>
+        <li><a href="chapters/volume-04/ch-094.html" data-chapter-link="chapters/volume-04/ch-094.html"><span class="ch-num">094</span><span class="ch-title">灯熄</span></a></li>
+        <li><a href="chapters/volume-04/ch-095.html" data-chapter-link="chapters/volume-04/ch-095.html"><span class="ch-num">095</span><span class="ch-title">空册</span></a></li>
+        <li><a href="chapters/volume-04/ch-096.html" data-chapter-link="chapters/volume-04/ch-096.html"><span class="ch-num">096</span><span class="ch-title">雪停</span></a></li>
+        <li><a href="chapters/volume-04/ch-097.html" data-chapter-link="chapters/volume-04/ch-097.html"><span class="ch-num">097</span><span class="ch-title">焚灯台启</span></a></li>
+        <li><a href="chapters/volume-04/ch-098.html" data-chapter-link="chapters/volume-04/ch-098.html"><span class="ch-num">098</span><span class="ch-title">决战·灯</span></a></li>
+        <li><a href="chapters/volume-04/ch-099.html" data-chapter-link="chapters/volume-04/ch-099.html"><span class="ch-num">099</span><span class="ch-title">决战·账</span></a></li>
+        <li><a href="chapters/volume-04/ch-100.html" data-chapter-link="chapters/volume-04/ch-100.html"><span class="ch-num">100</span><span class="ch-title">醒悟</span></a></li>
+        <li><a href="chapters/volume-04/ch-101.html" data-chapter-link="chapters/volume-04/ch-101.html"><span class="ch-num">101</span><span class="ch-title">引灯</span></a></li>
+        <li><a href="chapters/volume-04/ch-102.html" data-chapter-link="chapters/volume-04/ch-102.html"><span class="ch-num">102</span><span class="ch-title">烛渊</span></a></li>
+        <li><a href="chapters/volume-04/ch-103.html" data-chapter-link="chapters/volume-04/ch-103.html"><span class="ch-num">103</span><span class="ch-title">大夜启程</span></a></li>
+        <li><a href="chapters/volume-04/ch-104.html" data-chapter-link="chapters/volume-04/ch-104.html"><span class="ch-num">104</span><span class="ch-title">账本末页</span></a></li>
       </ol>
     </section>
-    <section aria-labelledby="volume-05">
+    <section class="volume-section" aria-labelledby="volume-05">
       <div class="volume-head" id="volume-05">
         <h2>卷五 · 长明</h2>
         <span>20 章 · 62,060 字</span>
       </div>
       <ol class="chapter-grid">
-        <li><a href="chapters/volume-05/ch-105.html"><span class="ch-num">105</span><span class="ch-title">人间百年</span></a></li>
-        <li><a href="chapters/volume-05/ch-106.html"><span class="ch-num">106</span><span class="ch-title">万灯盟</span></a></li>
-        <li><a href="chapters/volume-05/ch-107.html"><span class="ch-num">107</span><span class="ch-title">钟离</span></a></li>
-        <li><a href="chapters/volume-05/ch-108.html"><span class="ch-num">108</span><span class="ch-title">七娘</span></a></li>
-        <li><a href="chapters/volume-05/ch-109.html"><span class="ch-num">109</span><span class="ch-title">闻九</span></a></li>
-        <li><a href="chapters/volume-05/ch-110.html"><span class="ch-num">110</span><span class="ch-title">长明册</span></a></li>
-        <li><a href="chapters/volume-05/ch-111.html"><span class="ch-num">111</span><span class="ch-title">大夜</span></a></li>
-        <li><a href="chapters/volume-05/ch-112.html"><span class="ch-num">112</span><span class="ch-title">归墟外</span></a></li>
-        <li><a href="chapters/volume-05/ch-113.html"><span class="ch-num">113</span><span class="ch-title">夜王</span></a></li>
-        <li><a href="chapters/volume-05/ch-114.html"><span class="ch-num">114</span><span class="ch-title">照见</span></a></li>
-        <li><a href="chapters/volume-05/ch-115.html"><span class="ch-num">115</span><span class="ch-title">最后一灯</span></a></li>
-        <li><a href="chapters/volume-05/ch-116.html"><span class="ch-num">116</span><span class="ch-title">入归墟</span></a></li>
-        <li><a href="chapters/volume-05/ch-117.html"><span class="ch-num">117</span><span class="ch-title">烛渊</span></a></li>
-        <li><a href="chapters/volume-05/ch-118.html"><span class="ch-num">118</span><span class="ch-title">邀约</span></a></li>
-        <li><a href="chapters/volume-05/ch-119.html"><span class="ch-num">119</span><span class="ch-title">拒绝</span></a></li>
-        <li><a href="chapters/volume-05/ch-120.html"><span class="ch-num">120</span><span class="ch-title">决战</span></a></li>
-        <li><a href="chapters/volume-05/ch-121.html"><span class="ch-num">121</span><span class="ch-title">散灯</span></a></li>
-        <li><a href="chapters/volume-05/ch-122.html"><span class="ch-num">122</span><span class="ch-title">万灯升空</span></a></li>
-        <li><a href="chapters/volume-05/ch-123.html"><span class="ch-num">123</span><span class="ch-title">归来</span></a></li>
-        <li><a href="chapters/volume-05/ch-124.html"><span class="ch-num">124</span><span class="ch-title">你叫长明</span></a></li>
+        <li><a href="chapters/volume-05/ch-105.html" data-chapter-link="chapters/volume-05/ch-105.html"><span class="ch-num">105</span><span class="ch-title">人间百年</span></a></li>
+        <li><a href="chapters/volume-05/ch-106.html" data-chapter-link="chapters/volume-05/ch-106.html"><span class="ch-num">106</span><span class="ch-title">万灯盟</span></a></li>
+        <li><a href="chapters/volume-05/ch-107.html" data-chapter-link="chapters/volume-05/ch-107.html"><span class="ch-num">107</span><span class="ch-title">钟离</span></a></li>
+        <li><a href="chapters/volume-05/ch-108.html" data-chapter-link="chapters/volume-05/ch-108.html"><span class="ch-num">108</span><span class="ch-title">七娘</span></a></li>
+        <li><a href="chapters/volume-05/ch-109.html" data-chapter-link="chapters/volume-05/ch-109.html"><span class="ch-num">109</span><span class="ch-title">闻九</span></a></li>
+        <li><a href="chapters/volume-05/ch-110.html" data-chapter-link="chapters/volume-05/ch-110.html"><span class="ch-num">110</span><span class="ch-title">长明册</span></a></li>
+        <li><a href="chapters/volume-05/ch-111.html" data-chapter-link="chapters/volume-05/ch-111.html"><span class="ch-num">111</span><span class="ch-title">大夜</span></a></li>
+        <li><a href="chapters/volume-05/ch-112.html" data-chapter-link="chapters/volume-05/ch-112.html"><span class="ch-num">112</span><span class="ch-title">归墟外</span></a></li>
+        <li><a href="chapters/volume-05/ch-113.html" data-chapter-link="chapters/volume-05/ch-113.html"><span class="ch-num">113</span><span class="ch-title">夜王</span></a></li>
+        <li><a href="chapters/volume-05/ch-114.html" data-chapter-link="chapters/volume-05/ch-114.html"><span class="ch-num">114</span><span class="ch-title">照见</span></a></li>
+        <li><a href="chapters/volume-05/ch-115.html" data-chapter-link="chapters/volume-05/ch-115.html"><span class="ch-num">115</span><span class="ch-title">最后一灯</span></a></li>
+        <li><a href="chapters/volume-05/ch-116.html" data-chapter-link="chapters/volume-05/ch-116.html"><span class="ch-num">116</span><span class="ch-title">入归墟</span></a></li>
+        <li><a href="chapters/volume-05/ch-117.html" data-chapter-link="chapters/volume-05/ch-117.html"><span class="ch-num">117</span><span class="ch-title">烛渊</span></a></li>
+        <li><a href="chapters/volume-05/ch-118.html" data-chapter-link="chapters/volume-05/ch-118.html"><span class="ch-num">118</span><span class="ch-title">邀约</span></a></li>
+        <li><a href="chapters/volume-05/ch-119.html" data-chapter-link="chapters/volume-05/ch-119.html"><span class="ch-num">119</span><span class="ch-title">拒绝</span></a></li>
+        <li><a href="chapters/volume-05/ch-120.html" data-chapter-link="chapters/volume-05/ch-120.html"><span class="ch-num">120</span><span class="ch-title">决战</span></a></li>
+        <li><a href="chapters/volume-05/ch-121.html" data-chapter-link="chapters/volume-05/ch-121.html"><span class="ch-num">121</span><span class="ch-title">散灯</span></a></li>
+        <li><a href="chapters/volume-05/ch-122.html" data-chapter-link="chapters/volume-05/ch-122.html"><span class="ch-num">122</span><span class="ch-title">万灯升空</span></a></li>
+        <li><a href="chapters/volume-05/ch-123.html" data-chapter-link="chapters/volume-05/ch-123.html"><span class="ch-num">123</span><span class="ch-title">归来</span></a></li>
+        <li><a href="chapters/volume-05/ch-124.html" data-chapter-link="chapters/volume-05/ch-124.html"><span class="ch-num">124</span><span class="ch-title">你叫长明</span></a></li>
       </ol>
     </section>
   </div>
 </main>
-<footer class="footnote wrap">
+<footer class="footnote home-foot">
   <span>《长明》· 共 124 章 · 约 38.4 万字</span>
   <span>纯静态阅读站 · 无外部脚本与跟踪</span>
 </footer>
