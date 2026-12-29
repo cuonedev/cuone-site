@@ -1,0 +1,58 @@
+{
+  "title": "第十人",
+  "subtitle": "重生后成为TWICE第十人",
+  "status": "连载中",
+  "chapters": 7,
+  "latest": {
+    "n": 7,
+    "label": "第七章",
+    "title": "还钱宴"
+  },
+  "chars": 10491,
+  "plannedVolumes": [
+    {
+      "dir": "volume-01",
+      "label": "卷一 · 账本上的十万块",
+      "start": 1,
+      "end": 70
+    },
+    {
+      "dir": "volume-02",
+      "label": "卷二 · 多一张床",
+      "start": 71,
+      "end": 200
+    },
+    {
+      "dir": "volume-03",
+      "label": "卷三 · 新人怪物",
+      "start": 201,
+      "end": 330
+    },
+    {
+      "dir": "volume-04",
+      "label": "卷四 · 镜头之外",
+      "start": 331,
+      "end": 460
+    },
+    {
+      "dir": "volume-05",
+      "label": "卷五 · 续约风暴",
+      "start": 461,
+      "end": 540
+    },
+    {
+      "dir": "volume-06",
+      "label": "卷六 · 十个人的星期四",
+      "start": 541,
+      "end": 600
+    }
+  ],
+  "volumes": [
+    {
+      "dir": "volume-01",
+      "label": "卷一 · 账本上的十万块",
+      "start": 1,
+      "end": 7
+    }
+  ]
+}
